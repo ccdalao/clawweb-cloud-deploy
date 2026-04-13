@@ -198,23 +198,24 @@ PHP 7.0 + MySQL
 
 ## 🪜 安装方式
 
-### 方式 1：安装 `.skill` 文件
+### 方式 1：提示词安装 `skill` 文件
 
-如果你已经拿到了打包好的 Skill 文件，直接在 OpenClaw 中安装即可。
 
-当前正式目录：
-[clawweb-cloud-deploy](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy)
+先给 AI 这一段提示词，让它自动从 GitHub 下载、安装并初始化这个 Skill：
 
-当前分享包：
-[clawweb-cloud-deploy.skill](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy.skill)
+```text
+请从 GitHub 下载并安装这个 Skill：
+https://github.com/ccdalao/clawweb-cloud-deploy
 
-### 方式 2：作为本地 Skill 目录使用
+这是一个结构完整的 Skill，请你直接按完整 Skill 目录进行处理：
+1. 从 GitHub 下载它
+2. 正确放入你的 Skill / skills 目录
+3. 识别并读取里面的 SKILL.md、README.md、references、evals、examples、scripts
+4. 完成安装或初始化
+5. 安装完成后告诉我这个 Skill 已经可以开始使用
 
-将整个 Skill 目录放进你的技能目录后加载即可。
-
-Skill 主文件：
-[SKILL.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/SKILL.md)
-
+如果环境里已经有这个 Skill，就直接读取并启用它，不要重复折腾。
+```
 ---
 
 ## 📦 目录结构
@@ -249,22 +250,6 @@ clawweb-cloud-deploy/
 ---
 
 ## 🚀 使用方法
-
-先给 AI 这一段提示词，让它自动从 GitHub 下载、安装并初始化这个 Skill：
-
-```text
-请从 GitHub 下载并安装这个 Skill：
-https://github.com/ccdalao/clawweb-cloud-deploy
-
-这是一个结构完整的 Skill，请你直接按完整 Skill 目录进行处理：
-1. 从 GitHub 下载它
-2. 正确放入你的 Skill / skills 目录
-3. 识别并读取里面的 SKILL.md、README.md、references、evals、examples、scripts
-4. 完成安装或初始化
-5. 安装完成后告诉我这个 Skill 已经可以开始使用
-
-如果环境里已经有这个 Skill，就直接读取并启用它，不要重复折腾。
-```
 
 安装并启用后，实际使用时可以这样理解：
 
@@ -400,10 +385,10 @@ clawweb-deploy.json
 6. 产品信息
 
 示例配置：
-[clawweb-deploy.example.json](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/examples/clawweb-deploy.example.json)
+[clawweb-deploy.example.json](clawweb-cloud-deploy/examples/clawweb-deploy.example.json)
 
 配置结构说明：
-[config-schema.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/config-schema.md)
+[config-schema.md](clawweb-cloud-deploy/references/config-schema.md)
 
 ---
 
@@ -420,7 +405,7 @@ clawweb-deploy.json
 
 
 语气说明：
-[reply-style-guide.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/reply-style-guide.md)
+[reply-style-guide.md](clawweb-cloud-deploy/references/reply-style-guide.md)
 
 ---
 
@@ -435,27 +420,27 @@ clawweb-deploy.json
 5. 数据库连接默认按 Skill 内置约定来，不能把账号密码乱外传。
 
 评测文件：
-1. [evals.json](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/evals/evals.json)
-2. [trigger-evals.json](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/evals/trigger-evals.json)
+1. [evals.json](clawweb-cloud-deploy/evals/evals.json)
+2. [trigger-evals.json](clawweb-cloud-deploy/evals/trigger-evals.json)
 
 ---
 
 ## 📚 更多说明
 
 安装说明：
-[INSTALL.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/INSTALL.md)
+[INSTALL.md](clawweb-cloud-deploy/INSTALL.md)
 
 部署规则：
-[deployment-rules.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/deployment-rules.md)
+[deployment-rules.md](clawweb-cloud-deploy/references/deployment-rules.md)
 
 跨平台策略：
-[cross-platform-strategy.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/cross-platform-strategy.md)
+[cross-platform-strategy.md](clawweb-cloud-deploy/references/cross-platform-strategy.md)
 
 接口说明：
-[sdkey-api-reference.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/sdkey-api-reference.md)
+[sdkey-api-reference.md](clawweb-cloud-deploy/references/sdkey-api-reference.md)
 
 设计说明：
-[skill-design-notes.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/skill-design-notes.md)
+[skill-design-notes.md](clawweb-cloud-deploy/references/skill-design-notes.md)
 
 ---
 
