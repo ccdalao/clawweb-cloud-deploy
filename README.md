@@ -23,16 +23,43 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:0EA5E9,100:10B981&height=120&section=header&text=%E9%BE%99%E8%99%BE%F0%9F%A6%9E%E4%B8%8A%E4%BA%91%E2%98%81%EF%B8%8F&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 ## ✨ 这是什么
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🤖 AI 带路
+从“我不会部署”到“网站真的上线”
+
+</td>
+<td align="center" width="33%">
+
+### 🦞☁️ 一路上云
+围绕 `clawweb-deploy.json` 自动推进部署流程
+
+</td>
+<td align="center" width="33%">
+
+### 🌐 更适合小白
+少讲术语，多讲人话，像引导员一样陪你完成
+
+</td>
+</tr>
+</table>
+
+</div>
 
 `clawweb-cloud-deploy` 是一个面向 **OpenClaw / OpenCode / Claude Code** 用户的部署 Skill。
 
 它的目标很直接：
 
 1. 帮用户把已经做好的网站真正上线。
-2. 尽量不让用户去研究 FTP、虚拟主机、目录结构这些技术细节。
+2. 尽量不让用户去研究 FTP、云主机、目录结构这些技术细节。
 3. 把部署流程变成一个更像“拿钥匙 → 填登记表 → 上传网站 → 拿到网址”的过程。
 
 这个 Skill 面向的是：
@@ -40,15 +67,62 @@
 1. 已经把网页做出来了，但不会部署的人。
 2. 想让 AI 带着自己完成上线的人。
 3. 不想被一堆服务器术语吓退的人。
-4. 想把网站发布到 **龙虾🦞上云☁️** 虚拟主机的人。
+4. 想把网站发布到 **龙虾🦞上云☁️** 云主机的人。
+
+---
+
+## 🎁 免费上云入口
+
+<div align="center">
+
+### 🌐 龙虾🦞上云☁️ 官方入口
+
+# <http://idc.open.clawweb.top/>
+
+> 免费一键自动分配 **自定义前缀域名** ✨  
+> 免费提供 **云空间** ☁️  
+> 更适合用来上线个人主页、展示站、静态站、简单 PHP 网站 🚀
+
+</div>
+
+如果你还没有 `sd_key`，这里就是你最先要去的地方。
+
+你可以把这个网站理解成：
+
+1. 申请上云资格的入口 🔑
+2. 拿到部署钥匙 `sd_key` 的地方 🎫
+3. 自动分配域名和空间的入口 🌐
 
 ---
 
 ## 🌐 适用平台
 
-1. Windows
-2. macOS
-3. Linux
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🪟 Windows
+直接用，没问题
+
+</td>
+<td align="center" width="33%">
+
+### 🍎 macOS
+照样能走流程
+
+</td>
+<td align="center" width="33%">
+
+### 🐧 Linux
+同样支持部署思路
+
+</td>
+</tr>
+</table>
+
+</div>
 
 它默认考虑：
 
@@ -80,6 +154,27 @@
 
 ## ✅ 适合什么项目
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 👍 非常适合
+静态站 / HTML 页面 / PHP 小项目
+
+</td>
+<td align="center" width="50%">
+
+### ⚡ 推荐路线
+PHP 7.0 + MySQL
+
+</td>
+</tr>
+</table>
+
+</div>
+
 1. 纯 HTML / CSS / JS 网站
 2. Landing Page / 展示页 / 官网首页
 3. 静态网站
@@ -97,7 +192,7 @@
 4. 依赖 Docker / PM2 / systemd 的项目
 5. 需要复杂服务编排的项目
 
-如果你已经有项目，但它不是 PHP 路线，这个 Skill 不会直接乱部署，而是会先引导你把项目改造成更适合虚拟主机的形式。
+如果你已经有项目，但它不是 PHP 路线，这个 Skill 不会直接乱部署，而是会先引导你把项目改造成更适合云主机的形式。
 
 ---
 
@@ -154,6 +249,33 @@ clawweb-cloud-deploy/
 ---
 
 ## 🚀 使用方法
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 1️⃣ 准备项目
+有代码就直接用，没有也可以先建入口
+
+</td>
+<td align="center" width="33%">
+
+### 2️⃣ 获取 `sd_key`
+去龙虾🦞上云☁️拿到部署钥匙
+
+</td>
+<td align="center" width="33%">
+
+### 3️⃣ 继续上线
+查询空间 → 上传网站 → 拿到网址
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ### 场景 1：空白项目使用
 
@@ -212,7 +334,7 @@ Skill 会做什么：
 适合情况：
 
 1. 你已经有一个项目。
-2. 但它是 Next.js、Node、或其他不适合当前虚拟主机的路线。
+2. 但它是 Next.js、Node、或其他不适合当前云主机的路线。
 3. 你仍然想把它改造成适合这个空间的形式。
 
 推荐用法：
@@ -224,15 +346,15 @@ Skill 会做什么：
 或者更直接一点：
 
 ```text
-这个项目现在不是 PHP 项目。请你先根据当前功能，把它改写成适合虚拟主机部署的 PHP 版本，再继续用 clawweb-cloud-deploy 帮我上线。
+这个项目现在不是 PHP 项目。请你先根据当前功能，把它改写成适合云主机部署的 PHP 版本，再继续用 clawweb-cloud-deploy 帮我上线。
 ```
 
 Skill 的处理原则：
 
 1. 不会硬把不适合的项目直接部署上去。
-2. 会先明确告诉用户：当前项目不适合这类虚拟主机。
+2. 会先明确告诉用户：当前项目不适合这类云主机。
 3. 然后引导用户把路线改成 **PHP 7.0 + MySQL**。
-4. 再继续按虚拟主机能接受的形式部署。
+4. 再继续按云主机能接受的形式部署。
 
 ---
 
@@ -341,7 +463,7 @@ clawweb-deploy.json
 2. 更清晰的用户引导文案
 3. 更稳的跨平台兼容方案
 4. 更适合小白的部署体验优化
-5. 更多适合虚拟主机场景的案例
+5. 更多适合云主机场景的案例
 
 如果你要贡献，建议优先看：
 
@@ -387,3 +509,5 @@ clawweb-deploy.json
 
 `clawweb-cloud-deploy` 不是让用户学会服务器部署，
 而是让用户在 AI 的带领下，把网站更稳、更清楚、更少折腾地发到网上。🦞☁️🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0EA5E9,100:7C3AED&height=120&section=footer" width="100%" />
