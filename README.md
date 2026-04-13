@@ -367,11 +367,16 @@ Skill 的处理原则：
 1. 你的上云钥匙 🔑
 2. 你的空间门票 🎫
 3. 你的部署许可凭证 ✅
+4. 每个人都可以在<http://idc.open.clawweb.top/>申请免费使用基础空间
 
 **没有 `sd_key`，Skill 不会继续任何部署动作。**
 
 这不是限制用户，而是为了避免“看起来在部署，实际上根本没有可用空间”的假动作。
 
+龙虾🦞上云☁️地址：
+<http://idc.open.clawweb.top/>
+龙虾🦞上云☁️地址：
+<http://idc.open.clawweb.top/>
 龙虾🦞上云☁️地址：
 <http://idc.open.clawweb.top/>
 
@@ -391,7 +396,7 @@ clawweb-deploy.json
 2. `site_url`
 3. FTP 信息
 4. 远程目录
-5. 空间状态
+5. 云空间状态
 6. 产品信息
 
 示例配置：
@@ -412,8 +417,7 @@ clawweb-deploy.json
 2. 多分点
 3. 用白话
 4. 用比喻
-5. 多一点温柔引导感
-6. 像客服姐姐一样带用户往下走，但不丢规则
+
 
 语气说明：
 [reply-style-guide.md](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/references/reply-style-guide.md)
@@ -428,8 +432,6 @@ clawweb-deploy.json
 2. 已有静态项目时继续部署
 3. 已有 PHP 项目时继续部署
 4. 非 PHP 项目时先转路线
-5. 用户要求“说人话”
-6. 用户要求“更像客服姐姐”
 
 评测文件：
 [evals.json](file:///E:/000DeepLearn_DDD/A_clawwebtop/skills/clawweb-cloud-deploy/evals/evals.json)
@@ -474,26 +476,6 @@ clawweb-deploy.json
 
 ---
 
-## 📌 推荐仓库底部功能区
-
-你把这个 README 放到 GitHub 后，仓库底部建议再配上这些内容：
-
-1. Contributors
-2. Star History
-3. License
-4. Issues / Discussions
-
-### Contributors
-
-如果仓库公开，可以放：
-
-```md
-## Contributors
-
-<a href="https://github.com/<your-name-or-org>/<repo-name>/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=<your-name-or-org>/<repo-name>" />
-</a>
-```
 
 ### Star History
 
