@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "provider": "clawweb-cloud",
+  "sd_key": "在这里填你的 sd-key",
+  "site_url": "",
+  "ftp": {
+    "host": "",
+    "port": 21,
+    "username": "",
+    "password": "",
+    "remote_dir": "/wwwroot"
+  },
+  "runtime": {
+    "homepage": "index.php",
+    "backend": "php7.0",
+    "database": "mysql"
+  },
+  "host_status": "",
+  "product_name": "",
+  "expired_at": "",
+  "last_sync_at": ""
+}
