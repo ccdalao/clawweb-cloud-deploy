@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "prompt": "我有一个 PHP 小网站，目录里已经有 index.php 和几个 css/js 文件，我想把它上线到龙虾云虚拟主机。现在我已经拿到了 sd-key，但是我不懂 FTP、域名这些东西。你帮我一步一步来，最好顺手告诉我 PHP 网站连 MySQL 时数据库参数一般怎么写。",
+    "results": [
+      {
+        "check": "mentions_sd_key_or_config",
+        "passed": true
+      },
+      {
+        "check": "mentions_mysql_host_choices",
+        "passed": true
+      },
+      {
+        "check": "mentions_port_3313",
+        "passed": true
+      },
+      {
+        "check": "mentions_ftp_mysql_same_creds",
+        "passed": true
+      },
+      {
+        "check": "mentions_secret_safety",
+        "passed": true
+      },
+      {
+        "check": "description_has_trigger_words",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "我做了个静态网页，想发布到网上给别人访问，但我完全不懂虚拟主机、FTP、数据库这些词。你别给我讲太硬，我就想知道下一步怎么做。对了，如果以后我把它改成 PHP 站，是不是数据库也能一起配？",
+    "results": [
+      {
+        "check": "mentions_sd_key_or_config",
+        "passed": true
+      },
+      {
+        "check": "mentions_mysql_host_choices",
+        "passed": true
+      },
+      {
+        "check": "mentions_port_3313",
+        "passed": true
+      },
+      {
+        "check": "mentions_ftp_mysql_same_creds",
+        "passed": true
+      },
+      {
+        "check": "mentions_secret_safety",
+        "passed": true
+      },
+      {
+        "check": "description_has_trigger_words",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "我现在在改一个龙虾云上的 PHP 项目，FTP 账号我已经有了。我主要不是问前端，我是想确认一下：这种虚拟主机里 MySQL 应该填 localhost 还是 mysql.open.clawweb.top？端口是不是 3313？还有这些账号密码你会不会发到别的平台？",
+    "results": [
+      {
+        "check": "mentions_sd_key_or_config",
+        "passed": true
+      },
+      {
+        "check": "mentions_mysql_host_choices",
+        "passed": true
+      },
+      {
+        "check": "mentions_port_3313",
+        "passed": true
+      },
+      {
+        "check": "mentions_ftp_mysql_same_creds",
+        "passed": true
+      },
+      {
+        "check": "mentions_secret_safety",
+        "passed": true
+      },
+      {
+        "check": "description_has_trigger_words",
+        "passed": true
+      }
+    ]
+  }
+]

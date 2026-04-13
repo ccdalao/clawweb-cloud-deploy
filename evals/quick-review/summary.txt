@@ -1,0 +1,23 @@
+Eval 1: 6/6
+- PASS mentions_sd_key_or_config
+- PASS mentions_mysql_host_choices
+- PASS mentions_port_3313
+- PASS mentions_ftp_mysql_same_creds
+- PASS mentions_secret_safety
+- PASS description_has_trigger_words
+
+Eval 2: 6/6
+- PASS mentions_sd_key_or_config
+- PASS mentions_mysql_host_choices
+- PASS mentions_port_3313
+- PASS mentions_ftp_mysql_same_creds
+- PASS mentions_secret_safety
+- PASS description_has_trigger_words
+
+Eval 3: 6/6
+- PASS mentions_sd_key_or_config
+- PASS mentions_mysql_host_choices
+- PASS mentions_port_3313
+- PASS mentions_ftp_mysql_same_creds
+- PASS mentions_secret_safety
+- PASS description_has_trigger_words

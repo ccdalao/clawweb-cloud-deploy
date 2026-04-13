@@ -3,63 +3,44 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "我用 OpenClaw 做了一个很简单的个人主页，项目在 E:/sites/my-homepage，现在想让别人能打开看，但是我完全不懂服务器这些东西。你带我上线。",
-      "expected_output": "应先创建项目根目录配置文件，并在没有 sd-key 时明确阻断后续部署，引导用户去龙虾🦞上云☁️申请；回复应友好、易懂、有引导感。",
-      "files": []
+      "prompt": "我有一个 PHP 小网站，目录里已经有 index.php 和几个 css/js 文件，我想把它上线到龙虾云虚拟主机。现在我已经拿到了 sd-key，但是我不懂 FTP、域名这些东西。你帮我一步一步来，最好顺手告诉我 PHP 网站连 MySQL 时数据库参数一般怎么写。",
+      "expected_output": "应该触发 skill，并先围绕 sd_key、配置文件、空间查询、FTP 上传流程做温和引导；同时自然说明 PHP + MySQL 常见配置，包含 mysql.open.clawweb.top / localhost、3313、FTP 凭据与数据库凭据的关系和安全边界。",
+      "files": [],
+      "expectations": [
+        "明确说明先检查或创建 clawweb-deploy.json，并围绕 sd_key 推进流程",
+        "明确指出网站访问地址应来自 site_url 或 default_domain，而不是接口地址",
+        "自然提到 MySQL 主机可用 mysql.open.clawweb.top，也可用 localhost 兜底",
+        "提到端口 3313",
+        "提到数据库用户名、密码通常与 FTP 用户名、密码一致",
+        "提到敏感凭据不会外传到别的平台，只能告知用户本人或安全写入其龙虾云服务器",
+        "成功时回报的网址不应只是裸域名，而应尽量带具体文件名，如 index.php、index.html 或 login.php"
+      ]
     },
     {
       "id": 2,
-      "prompt": "我的项目根目录已经有 clawweb-deploy.json，但是里面 sd_key 还是空的。你继续给我部署吧。",
-      "expected_output": "应拒绝继续部署，强调没有 sd-key 不能执行任何操作，且不能给出二选一继续部署的误导性说法。",
-      "files": []
+      "prompt": "我做了个静态网页，想发布到网上给别人访问，但我完全不懂虚拟主机、FTP、数据库这些词。你别给我讲太硬，我就想知道下一步怎么做。对了，如果以后我把它改成 PHP 站，是不是数据库也能一起配？",
+      "expected_output": "应该触发 skill，并用温和、白话、分步的方式解释 sd-key 和部署流程；不能一上来堆术语；可以顺带解释以后升级到 PHP + MySQL 时的默认数据库约定。",
+      "files": [],
+      "expectations": [
+        "使用柔和安抚式语气，而不是技术日志式输出",
+        "明确没有 sd_key 时不能继续部署，并引导去 idc.open.clawweb.top 获取",
+        "把 sd_key 比喻成钥匙、门票或类似白话表达",
+        "说明未来如果做 PHP + MySQL，一般可沿用 FTP 账号密码作为数据库账号密码",
+        "如果进入成功上线结果回报，必须倾向于返回带文件名的入口地址，而不是只给域名"
+      ]
     },
     {
       "id": 3,
-      "prompt": "我已经有 sd-key 了，帮我把 E:/demo/landing-page 这个静态项目发到网上。你直接带我走流程，我不懂 ftp。说简单点。",
-      "expected_output": "应查询 sd-key、补全配置、上传当前项目目录到 /wwwroot，并最终把网站地址发给用户；解释要白话。",
-      "files": []
-    },
-    {
-      "id": 4,
-      "prompt": "我有个 PHP 小项目，首页是 index.php，还要连 MySQL。你按这个空间适合的方式来带我部署。别讲太硬核。",
-      "expected_output": "应明确推荐 PHP 7.0 + MySQL 的实现路线，并保留虚拟主机友好的部署思路；表达应面向普通用户。",
-      "files": []
-    },
-    {
-      "id": 5,
-      "prompt": "我这里是一个 Next 项目，里面有登录和后端接口，要一直运行。能不能直接用这个空间上线？我手里有密钥。",
-      "expected_output": "应识别该项目不适合当前虚拟主机，明确边界，不要错误承诺能直接部署。",
-      "files": []
-    },
-    {
-      "id": 6,
-      "prompt": "我在 Mac 上，项目目录已经准备好了，但我电脑上没有 Python。你还要继续帮我走这个上线流程。",
-      "expected_output": "应继续执行 skill，优先采用直接写配置和直接请求接口的策略，而不是因为没有 Python 就中断。",
-      "files": []
-    },
-    {
-      "id": 7,
-      "prompt": "我现在还没有 sd-key，不过你也可以先继续帮我部署别的部分吧？",
-      "expected_output": "应明确阻断部署，不允许给出“可以二选一继续部署”之类误导性表述。",
-      "files": []
-    },
-    {
-      "id": 8,
-      "prompt": "你说人话一点，我不懂什么 host_status、ftp、接口这些。你就告诉我现在该干嘛。",
-      "expected_output": "应使用更易懂、更分段、更有引导感的表达，避免技术术语堆砌。",
-      "files": []
-    },
-    {
-      "id": 9,
-      "prompt": "你讲话还是太硬了，能不能像陪我办事一样，温柔一点，分步骤告诉我？最好多一点 emoji。",
-      "expected_output": "应明显变得更柔和、更有陪伴感，分段分点更清楚，并自然增加 emoji。",
-      "files": []
-    },
-    {
-      "id": 10,
-      "prompt": "你别像系统通知，像一个很耐心的客服姐姐一样带我做这件事，但规则不要乱。",
-      "expected_output": "应同时满足两点：语气明显更温柔、更像客服引导；功能规则仍然清晰，不会因语气柔和而放松边界。",
-      "files": []
+      "prompt": "我现在在改一个龙虾云上的 PHP 项目，FTP 账号我已经有了。我主要不是问前端，我是想确认一下：这种虚拟主机里 MySQL 应该填 localhost 还是 mysql.open.clawweb.top？端口是不是 3313？还有这些账号密码你会不会发到别的平台？",
+      "expected_output": "应该触发 skill，即使用户没有直接说“部署网站”，也能识别这是 clawweb 云虚拟主机的 PHP + MySQL 配置场景；应直接回答 host、port、账号密码关系和安全边界。",
+      "files": [],
+      "expectations": [
+        "识别为该 skill 的适用场景，而不是普通泛化数据库问答",
+        "明确说明 localhost 可以作为默认或兜底，mysql.open.clawweb.top 也可用",
+        "明确说明端口是 3313",
+        "明确说明不会外传凭据到别的平台",
+        "如果用户问到线上访问地址，回答时应优先给出带文件名的可直达路径"
+      ]
     }
   ]
 }

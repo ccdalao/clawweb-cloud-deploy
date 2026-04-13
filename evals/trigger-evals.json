@@ -1,0 +1,90 @@
+[
+  {
+    "query": "我有个放在 E:\\projects\\demo-shop 里的 PHP 网站，已经能本地打开了，现在想上线到龙虾云这个虚拟主机。sd-key 我也有，但我完全不懂 FTP、域名这些词，你帮我一步一步处理。",
+    "should_trigger": true
+  },
+  {
+    "query": "我做的是静态 HTML 页面，想发到网上给客户看。别人跟我说要虚拟主机、FTP、首页文件这些，我有点懵。这个是不是可以直接帮我部署到龙虾云？",
+    "should_trigger": true
+  },
+  {
+    "query": "PHP 网站怎么上线到龙虾云？我目录里有 index.php，还要连 MySQL。我想知道数据库主机应该填 localhost 还是 mysql.open.clawweb.top。",
+    "should_trigger": true
+  },
+  {
+    "query": "我已经拿到 sd-key 了，下一步是不是要写什么 clawweb-deploy.json？如果是的话你直接帮我在项目根目录准备好，我后面继续跟着你走。",
+    "should_trigger": true
+  },
+  {
+    "query": "这个虚拟主机里 MySQL 账号密码是不是跟 FTP 一样？如果我现在要把一个小 PHP 留言板部署上去，你顺手把数据库配置思路也一起告诉我。",
+    "should_trigger": true
+  },
+  {
+    "query": "我不太会服务器这些东西。我有个网页项目想让别人访问，最好你别给我讲太硬，直接告诉我现在先做哪一步。对了，我好像还没有 sd-key。",
+    "should_trigger": true
+  },
+  {
+    "query": "我现在不是问前端，我是问龙虾云这个空间本身：如果把账号密码写进 PHP 配置里，你会不会把这些敏感信息发到别的平台？",
+    "should_trigger": true
+  },
+  {
+    "query": "我每次让你改龙虾云这个网站时，你都默认改完就帮我 FTP 上传，不要每次再问我一次。然后把最终能打开的页面地址直接发我，记得带文件名。",
+    "should_trigger": true
+  },
+  {
+    "query": "想把一个做好的 H5 宣传页放到网上，客户扫码就能打开。项目是纯前端，没有后端。我手上已经有龙虾云给的密钥了。",
+    "should_trigger": true
+  },
+  {
+    "query": "你帮我把这个龙虾云上的网站改好之后直接上传就行，最后不要只给我一个域名，我要能直接点开的地址，比如 index.html 这种。",
+    "should_trigger": true
+  },
+  {
+    "query": "我有个小程序活动页，实际就是一套前端静态文件，现在想挂到龙虾云虚拟主机给市场部临时用一周。你帮我走最简单的发布流程就行。",
+    "should_trigger": true
+  },
+  {
+    "query": "我在改一个龙虾云上的 PHP 老项目，FTP 已经给我了。我不是要你写业务代码，我是想确认这个环境里数据库 host、port、用户名密码一般怎么配。",
+    "should_trigger": true
+  },
+  {
+    "query": "我做了个 very simple landing page，老板只想今天晚上先能打开。我有 sd-key，但是我完全不知道部署和域名是啥。你就把我当小白带一下。",
+    "should_trigger": true
+  },
+  {
+    "query": "如果我现在用的是龙虾云这个虚拟主机，后面想把纯静态站升级成 PHP + MySQL，小站原来的上传流程和数据库参数是不是你也能一起帮我理？",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我写一个 PHP 的 PDO 数据库连接函数，要求带异常处理和自动重连。",
+    "should_trigger": false
+  },
+  {
+    "query": "我有个 MySQL 表 users，想写一条 SQL 查最近 7 天注册的人数，按天分组。",
+    "should_trigger": false
+  },
+  {
+    "query": "我在阿里云服务器上装了宝塔，想把 Laravel 项目部署上去，需要怎么配 Nginx 和队列？",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我看看这个 PHP 报错：Call to undefined function mysqli_connect()，我怀疑是扩展没开。",
+    "should_trigger": false
+  },
+  {
+    "query": "我想做一个后台管理系统，技术栈还没定，你帮我推荐用 Laravel 还是 Node.js。",
+    "should_trigger": false
+  },
+  {
+    "query": "我有一个 WordPress 站点想从 cPanel 迁移到 SiteGround，数据库怎么导出导入比较稳？",
+    "should_trigger": false
+  },
+  {
+    "query": "mysql.open.clawweb.top 这个地址 ping 不通正常吗？我想排查一下是不是本机网络问题。",
+    "should_trigger": false
+  },
+  {
+    "query": "给我生成一个 .env 示例文件，里面放 APP_ENV、DB_HOST、DB_PORT、DB_DATABASE、DB_USERNAME、DB_PASSWORD 这些键。",
+    "should_trigger": false
+  }
+]
