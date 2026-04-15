@@ -206,7 +206,7 @@ PHP 7.0 + MySQL
 ```text
 请从 GitHub 下载并安装这个 Skill：
 https://github.com/ccdalao/clawweb-cloud-deploy
-
+建议下载zip并解压(https://github.com/ccdalao/clawweb-cloud-deploy/archive/refs/heads/main.zip)
 这是一个结构完整的 Skill，请你直接按完整 Skill 目录进行处理：
 1. 从 GitHub 下载它
 2. 正确放入你的 Skill / skills 目录
